@@ -501,8 +501,7 @@
     S.cache = {};
     $('#peran').innerHTML = '';
     $('#tab').innerHTML = '';
-    $('#sapa').innerHTML = `<div class="sapa-kiri"><div class="salam">Portal klien privat</div><h1>Laporan keuangan Anda</h1>
-      <div class="ket">Rencana, portofolio, dan perlindungan keluarga dalam satu tempat.</div></div>`;
+    $('#sapa').innerHTML = `<div class="sapa-kiri"><div class="salam">Portal klien privat</div></div>`;
     $('#isi').innerHTML = `<div class="masuk kartu">
         <div class="masuk-logo" aria-hidden="true">IH</div>
         <h1>Masuk ke portal</h1>
