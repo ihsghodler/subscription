@@ -262,6 +262,10 @@ body { background: linear-gradient(180deg, #f6f2e9 0%, #f2ece0 60%, #efe8da 100%
 .masuk-tombol { display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 48px; margin-bottom: 22px; }
 .masuk-pesan { margin: 0 0 18px; padding: 10px 14px; border-radius: 10px; font-size: 13px; background: var(--kartu-2); border: 1px solid var(--garis); color: var(--tinta-2); }
 .masuk-pesan.galat { background: #fbebeb; border-color: #efc4c4; color: #8f1f1f; }
+.masuk-daftar { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: -6px 0 22px; font-size: 12.5px; color: var(--tinta-2); }
+.tombol-wa { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 280px; max-width: 100%; height: 40px; border-radius: 999px; border: 1px solid var(--emas); color: var(--tinta); background: transparent; font-size: 14px; font-weight: 500; text-decoration: none; transition: background .2s, color .2s; }
+.tombol-wa svg { color: #1f9d55; }
+.tombol-wa:hover, .tombol-wa:focus-visible { background: linear-gradient(135deg, #f6eedb, #efe2c2); }
 .masuk-janji { list-style: none; margin: 0; padding: 18px 0 0; border-top: 1px solid var(--garis); text-align: left; font-size: 12.5px; color: var(--tinta-2); }
 .masuk-janji li { position: relative; padding-left: 22px; margin: 7px 0; }
 .masuk-janji li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--emas); font-weight: 600; }
